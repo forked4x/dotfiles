@@ -20,10 +20,10 @@ if OS.mac?
   npm  "intelephense"
 
   # Language Servers
-  brew "basedpyright"
   brew "gopls"
   brew "lua-language-server"
   brew "ruff"
+  brew "ty"
   brew "typescript"
   brew "vscode-langservers-extracted"
 

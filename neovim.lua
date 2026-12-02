@@ -416,13 +416,13 @@ require("lazy").setup({
       })
 
       vim.lsp.enable({
-        "basedpyright",
         "gopls",
         "intelephense",
         "jsonls",
         "lua_ls",
         "ruff",
         "tsc",
+        "ty",
       })
 
       vim.api.nvim_create_autocmd("LspAttach", {
