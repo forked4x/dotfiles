@@ -49,6 +49,8 @@ if [[ $(uname) == "Darwin" ]]; then
         touch ~/.hushlogin
         defaults -currentHost write -globalDomain NSStatusItemSpacing -int 8
         defaults -currentHost write -globalDomain NSStatusItemSelectionPadding -int 6
+        # Disable Ctrl+Cmd+D dictionary lookup keymap
+        defaults write com.apple.symbolichotkeys AppleSymbolicHotKeys -dict-add 70 '<dict><key>enabled</key><false/></dict>'
     fi
     if [[ ! -d ~/.config/hammerspoon ]]; then
         defaults write org.hammerspoon.Hammerspoon MJConfigFile "~/.config/hammerspoon/init.lua"
