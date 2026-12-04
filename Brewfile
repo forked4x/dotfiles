@@ -33,7 +33,6 @@ if OS.mac?
   cask "claude"
   cask "claude-code@latest"
   cask "docker-desktop"
-  cask "font-0xproto"
   cask "google-chrome"
   cask "hammerspoon"
   cask "handbrake-app"
